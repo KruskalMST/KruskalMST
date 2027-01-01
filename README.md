@@ -1,3 +1,5 @@
+## Hi there 👋
+
 ## Ema | UCI Computer Science
 
 CS student at UC Irvine building machine learning systems, data pipelines, and full-stack apps, with a focus on health data.
