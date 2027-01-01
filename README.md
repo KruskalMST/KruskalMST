@@ -2,7 +2,7 @@
 
 ## Ema | UCI Computer Science
 
-CS student at UC Irvine building machine learning systems, data pipelines, and full-stack apps, with a focus on health data.
+CS student at UC Irvine building software systems, data pipelines, and full-stack apps, with a focus on health data.
 
 ### What I'm working on
 - **Published research** (NORA workshop at NeurIPS 2025): an agentic RAG pipeline with dual text encoders that reached 82.09% accuracy on PubMedQA, ahead of BioBERT at 80.80%.
