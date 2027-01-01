@@ -1,28 +1,22 @@
-## Hi there 👋
+## Ema | UCI Computer Science
 
-## Ema | UCI Computer Science + Statistics
+CS student at UC Irvine building machine learning systems, data pipelines, and full-stack apps, with a focus on health data.
 
-I'm an undergraduate student at UCI focused on machine learning, software engineering, and statistical modeling. My work sits at the intersection of theoretical foundations and practical implementation, with the central focus of applying machine learning to new problems. I architect scalable software systems to solve complex, large-scale challenges.
+### What I'm working on
+- **Published research** (NORA workshop at NeurIPS 2025): an agentic RAG pipeline with dual text encoders that reached 82.09% accuracy on PubMedQA, ahead of BioBERT at 80.80%.
 
-## Core Focus Areas
+### Featured projects
+- **[MotionNow](repo link)**: iOS app connecting UCI students with shared interests. TypeScript/JavaScript frontend with a Supabase and PostgreSQL backend. Features include authentication, profiles, interest tags, live locations, proximity preferences, messaging, ratings, reports, and recommendation activity events.
 
-Machine Learning & AI: Predictive modeling, statistical learning algorithms, deep learning.
+### Experience
+- **Learning Assistant, Discrete Mathematics (ICS 6D), UC Irvine**: support lectures, hold office hours, and lead midterm review sessions.
 
-Applied Mathematics & Stats: Continuous probability, algorithm & mathematical analysis.
+### Skills
+Python, C++, Java, SQL, TypeScript, R · Hugging Face, Supabase, Git
 
-Systems & Data Engineering: Data structures, efficient pipeline design, visualization.
-
-## Featured Projects & Work
-
-[IN4MATX-43] — mobile app with authentication helpers, profiles, interest tags, live locations, proximity preferences, messaging, ratings, reports, and recommendation activity events.
-
-## Featured Coursework
-
-- Mathematics & Logic: Multivariable Calculus (Math 2D), Linear Algebra (Math 3A), Differential Equations (Math 3D), Discrete Mathematics (I&C SCI 6D), Boolean Logic (I&C SCI 6B) (A+)
-
-- Computer Science & Software: Data Structures & Algorithms (Stanford OHS), Accelerated Python Programming & Libraries (I&C SCI H32), Intermediate Programming (I&C SCI 33), Intro to Software Engineering (IN4MATX 43), Programming in C++ (ICS 45C), Introduction to Data Management (COMPSCI 122A)
-
-- Statistics & Data Science: Statistical Computing & Exploratory Data Analysis (Stats 68), Intro to Probability & Statistics for CS (Stats 67) (A+)
+### Coursework
+- **Highlights:** Introduction to Probability & Statistics for CS (STATS 67, A+) · Boolean Logic & Discrete Structures (I&C SCI 6B, A+)
+- **Coming up (Winter 2027):** Computer Networks (COMPSCI 132), Data Structure Implementation & Analysis (ICS 46), Introductory Computer Organization (ICS 51)
 
 ## Connect & Collaborate
 
