@@ -8,7 +8,7 @@ CS student at UC Irvine building machine learning systems, data pipelines, and f
 - **Published research** (NORA workshop at NeurIPS 2025): an agentic RAG pipeline with dual text encoders that reached 82.09% accuracy on PubMedQA, ahead of BioBERT at 80.80%.
 
 ### Featured projects
-- **[MotionNow](repo link)**: iOS app connecting UCI students with shared interests. TypeScript/JavaScript frontend with a Supabase and PostgreSQL backend. Features include authentication, profiles, interest tags, live locations, proximity preferences, messaging, ratings, reports, and recommendation activity events.
+- **MotionNow**: iOS app connecting UCI students with shared interests. TypeScript/JavaScript frontend with a Supabase and PostgreSQL backend. Features include authentication, profiles, interest tags, live locations, proximity preferences, messaging, ratings, reports, and recommendation activity events.
 
 ### Experience
 - **Learning Assistant, Discrete Mathematics (ICS 6D), UC Irvine**: support lectures, hold office hours, and lead midterm review sessions.
