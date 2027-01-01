@@ -2,7 +2,7 @@
 
 ## Ema | UCI Computer Science
 
-CS student at UC Irvine building software systems and data pipelines.
+CS student at UC Irvine focused on full-stack development, data engineering, and software systems.
 
 ### What I'm working on
 - **Published research** (NORA workshop at NeurIPS 2025): an agentic RAG pipeline with dual text encoders that reached 82.09% accuracy on PubMedQA, ahead of BioBERT at 80.80%.
@@ -15,10 +15,6 @@ CS student at UC Irvine building software systems and data pipelines.
 
 ### Skills
 Python, C++, Java, SQL, TypeScript, R · Hugging Face, Supabase, Git
-
-### Coursework
-- **Highlights:** Introduction to Probability & Statistics for CS (STATS 67, A+) · Boolean Logic & Discrete Structures (I&C SCI 6B, A+)
-- **Coming up (Winter 2027):** Computer Networks (COMPSCI 132), Data Structure Implementation & Analysis (ICS 46), Introductory Computer Organization (ICS 51)
 
 ## Connect & Collaborate
 
