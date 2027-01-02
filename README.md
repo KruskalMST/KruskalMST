@@ -7,7 +7,7 @@ CS student at UC Irvine focused on full-stack development, data engineering, and
 ### What I'm working on
 - **Published research** (NORA workshop at NeurIPS 2025): an agentic RAG pipeline with dual text encoders that reached 82.09% accuracy on PubMedQA, ahead of BioBERT at 80.80%.
 
-### Featured projects
+### Featured Projects
 - **MotionNow**: iOS app connecting UCI students with shared interests. TypeScript/JavaScript frontend with a Supabase and PostgreSQL backend. Features include authentication, profiles, interest tags, live locations, proximity preferences, messaging, ratings, reports, and recommendation activity events.
 
 ### Experience
@@ -17,7 +17,7 @@ CS student at UC Irvine focused on full-stack development, data engineering, and
 Python, C++, Java, SQL, TypeScript, R · Hugging Face, Supabase, Git
 
 ### Outside of Code
-Former competitive USTA junior tennis player. Interests include mathematics and developing small games.
+Former competitive USTA junior tennis player. Interests include mathematics, literature and poetry (modernism and Romanticism), and developing small games.
 
 ## Connect & Collaborate
 
