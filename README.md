@@ -16,6 +16,9 @@ CS student at UC Irvine focused on full-stack development, data engineering, and
 ### Skills
 Python, C++, Java, SQL, TypeScript, R · Hugging Face, Supabase, Git
 
+### Outside of Code
+Former competitive USTA junior tennis player. Interests include mathematics and developing small games.
+
 ## Connect & Collaborate
 
 Email: seiberte@uci.edu
